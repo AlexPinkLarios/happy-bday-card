@@ -1,32 +1,20 @@
-# React + TypeScript + Vite
+# Happy Birthday Card
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Tarjeta de cumpleaños interactiva hecha con React, TypeScript y Vite. Al completar la melodía de nueve notas se revela una sorpresa con fotos y música sintetizada en el navegador.
 
-Currently, two official plugins are available:
+## Desarrollo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```sh
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Producción
+
+```sh
+npm run build
+```
+
+Vite genera el sitio estático en `dist/`, listo para desplegar en Netlify.
+
+La secuencia del piano se configura en `src/song.json`. Las fotos de la sorpresa están en `src/assets/`.
