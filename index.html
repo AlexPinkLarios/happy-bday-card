@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b1a">
+    <meta name="description" content="Una aventura musical para celebrar un cumpleaños especial.">
+    <title>Una melodía para ti · Feliz cumpleaños</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="scene">
+      <div class="stars stars-one" aria-hidden="true"></div>
+      <div class="stars stars-two" aria-hidden="true"></div>
+      <div class="moon" aria-hidden="true"></div>
+
+      <section class="birthday-card" aria-labelledby="card-title">
+        <div class="card-topline">
+          <span class="topline-rule" aria-hidden="true"></span>
+          <p>Una pequeña aventura para ti</p>
+          <span class="topline-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="hero">
+          <div class="sparkle sparkle-left" aria-hidden="true">✦</div>
+          <p class="eyebrow">PARA UN GRAN AMIGO</p>
+          <h1 id="card-title">Feliz cumpleaños</h1>
+          <p class="hero-copy">El bosque guarda una melodía especial.<br>¿Puedes encontrarla?</p>
+          <div class="hero-divider" aria-hidden="true">
+            <span></span><span class="divider-leaf">❧</span><span></span>
+          </div>
+        </div>
+
+        <section class="music-box" aria-labelledby="music-title">
+          <div class="music-heading">
+            <div class="music-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" focusable="false">
+                <path d="M19.2 5.5v16.1a4.5 4.5 0 1 1-2-3.7V9.1l10-2.4v11.2a4.5 4.5 0 1 1-2-3.7V4z"></path>
+              </svg>
+            </div>
+            <div>
+              <p class="section-kicker">EL RETO DEL BOSQUE</p>
+              <h2 id="music-title">Sigue el canto</h2>
+            </div>
+          </div>
+
+          <p id="status" class="status" role="status" aria-live="polite">Escucha la melodía y repítela en el piano.</p>
+          <div id="progress" class="progress" role="group" aria-label="Progreso de la melodía, 0 de 9 notas">
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+            <span class="progress-dot"></span>
+          </div>
+
+          <div class="piano-scroll">
+            <div id="piano" class="piano" aria-label="Piano de nueve notas">
+              <button class="piano-key" type="button" data-note="C4" data-key="a" aria-label="Do, tecla A">
+                <span class="key-name">Do</span><span class="key-shortcut">A</span>
+              </button>
+              <button class="piano-key" type="button" data-note="D4" data-key="s" aria-label="Re, tecla S">
+                <span class="key-name">Re</span><span class="key-shortcut">S</span>
+              </button>
+              <button class="piano-key" type="button" data-note="E4" data-key="d" aria-label="Mi, tecla D">
+                <span class="key-name">Mi</span><span class="key-shortcut">D</span>
+              </button>
+              <button class="piano-key" type="button" data-note="F4" data-key="f" aria-label="Fa, tecla F">
+                <span class="key-name">Fa</span><span class="key-shortcut">F</span>
+              </button>
+              <button class="piano-key" type="button" data-note="G4" data-key="g" aria-label="Sol, tecla G">
+                <span class="key-name">Sol</span><span class="key-shortcut">G</span>
+              </button>
+              <button class="piano-key" type="button" data-note="A4" data-key="h" aria-label="La, tecla H">
+                <span class="key-name">La</span><span class="key-shortcut">H</span>
+              </button>
+              <button class="piano-key" type="button" data-note="B4" data-key="j" aria-label="Si, tecla J">
+                <span class="key-name">Si</span><span class="key-shortcut">J</span>
+              </button>
+              <button class="piano-key" type="button" data-note="C5" data-key="k" aria-label="Do agudo, tecla K">
+                <span class="key-name">Do</span><span class="key-shortcut">K</span>
+              </button>
+              <button class="piano-key" type="button" data-note="D5" data-key="l" aria-label="Re agudo, tecla L">
+                <span class="key-name">Re</span><span class="key-shortcut">L</span>
+              </button>
+            </div>
+          </div>
+          <p class="keyboard-hint">Toca las teclas o usa <kbd>A</kbd>–<kbd>L</kbd></p>
+
+          <div class="controls">
+            <button id="listen-button" class="button button-primary" type="button">
+              <span aria-hidden="true">▶</span> Escuchar pista
+            </button>
+            <button id="reset-button" class="button button-quiet" type="button">Empezar de nuevo</button>
+          </div>
+
+          <div id="birthday-message" class="birthday-message" hidden>
+            <span class="message-star" aria-hidden="true">✧</span>
+            <p>¡Lo lograste! Que este nuevo año esté lleno de aventuras, música y momentos increíbles.</p>
+            <strong>¡Feliz cumpleaños!</strong>
+            <span class="message-star" aria-hidden="true">✧</span>
+          </div>
+        </section>
+
+        <footer>
+          <span class="footer-leaf" aria-hidden="true">❧</span>
+          <p>Hecho con cariño, nota por nota</p>
+          <span class="footer-leaf footer-leaf-flip" aria-hidden="true">❧</span>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
