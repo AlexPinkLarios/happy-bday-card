@@ -1,5 +1,5 @@
 :root {
-  font-family: 'Trebuchet MS', 'Gill Sans', sans-serif;
+  font-family: "Trebuchet MS", "Gill Sans", sans-serif;
   color: #e5e3d9;
   background: #111313;
   font-synthesis: none;
@@ -13,7 +13,18 @@
   --line: rgba(218, 220, 214, 0.2);
 }
 
-* { box-sizing: border-box; }
-body { min-width: 320px; min-height: 100vh; margin: 0; }
-button { font: inherit; }
-::selection { color: #111313; background: #e1a8ac; }
+* {
+  box-sizing: border-box;
+}
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+button {
+  font: inherit;
+}
+::selection {
+  color: #111313;
+  background: #e1a8ac;
+}
