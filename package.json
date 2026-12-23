@@ -1,0 +1,17 @@
+{
+  "name": "happy-bday-card",
+  "version": "1.0.0",
+  "description": "pa mandar happy birtdays pa",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://localhost:26831/AlexPinkLarios/happy-bday-card"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
